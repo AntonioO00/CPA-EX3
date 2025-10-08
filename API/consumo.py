@@ -34,7 +34,7 @@ print("Status:", resp.status_code)
 print(json.dumps(resp.json(), indent=2, ensure_ascii=False))
 
 
-print("atualizando produto 2")
+print("\n atualizando produto 2") 
 atualizacao = {
     "estoque": 99,
     "preco": 79.90

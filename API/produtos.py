@@ -119,12 +119,15 @@ def add_produto(produto):
 
 def atualiza_produto(id, dados):
     produto = produto_id(id)
-    if produto:
-        for chave, valor in dados.items():
-            if chave in produto and chave != 'id':
-                produto[chave] = valor
-        return produto
-    return None
+    if produto is None:
+        return None
+    
+    for campo, novo_valor in dados.items():
+        if campo in produto and campo != 'id':
+            produto[campo] = novo_valor
+            
+    return produto
+
 
 def deleta_produto(id):
     global produtos
